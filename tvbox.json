@@ -1,0 +1,104 @@
+{
+  "spider": "",
+  "wallpaper": "",
+  "logo": "",
+  "notice": "awesome-zhuiju-free 15个TVBox/影视仓配置源索引",
+  "sources": [
+    {
+      "key": "饭太硬",
+      "name": "饭太硬",
+      "url": "http://www.饭太硬.net/tv",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "摸鱼儿",
+      "name": "摸鱼儿",
+      "url": "http://摸鱼儿.cc",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "王二小",
+      "name": "王二小",
+      "url": "http://new.王二小放牛娃.top",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "肥猫",
+      "name": "肥猫",
+      "url": "http://肥猫.net/",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "小盒子4K",
+      "name": "小盒子4K",
+      "url": "http://xhztv.top/4k.json",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "老刘备",
+      "name": "老刘备",
+      "url": "https://raw.liucn.cc/box/m.json",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "小马",
+      "name": "小马",
+      "url": "https://szyyds.cn/tv/x.json",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "小盒子单仓",
+      "name": "小盒子单仓",
+      "url": "http://xhztv.top/xhz",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "VOX",
+      "name": "VOX",
+      "url": "http://rihou.cc:88/demo.php",
+      "reachable_in_repo_check": false
+    },
+    {
+      "key": "嗷呜",
+      "name": "嗷呜",
+      "url": "http://itv666.cc/aowu/config.webp",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "无名",
+      "name": "无名",
+      "url": "https://6800.kstore.vip/fish.json",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "小盒子多仓",
+      "name": "小盒子多仓",
+      "url": "http://xhztv.top/dc",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "拾光多仓",
+      "name": "拾光多仓",
+      "url": "http://xmbjm.fh4u.org/dc.txt",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "挺好分享多仓",
+      "name": "挺好分享多仓",
+      "url": "http://ztha.top/TVBox/GYCK.json",
+      "reachable_in_repo_check": true
+    },
+    {
+      "key": "小盒子",
+      "name": "小盒子",
+      "url": "https://www.xhztv.pro",
+      "reachable_in_repo_check": true
+    }
+  ],
+  "sites": [],
+  "parses": [],
+  "flags": [],
+  "rules": [],
+  "hosts": [],
+  "lives": []
+}
